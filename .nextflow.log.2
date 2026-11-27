@@ -1,0 +1,105 @@
+Nov-27 19:26:56.879 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf -resume
+Nov-27 19:26:56.924 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.10.7
+Nov-27 19:26:56.954 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/sunandini/.nextflow/plugins; core-plugins: nf-agent-pi@0.6.0,nf-agent@0.2.0,nf-amazon@3.12.1,nf-azure@1.24.5,nf-cloudcache@0.6.2,nf-codecommit@0.6.1,nf-console@1.3.1,nf-google@1.29.1,nf-k8s@1.6.2,nf-seqera@0.26.3,nf-tower@1.32.2,nf-wave@1.22.7
+Nov-27 19:26:56.972 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Nov-27 19:26:56.973 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Nov-27 19:26:56.975 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+Nov-27 19:26:56.989 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Nov-27 19:26:57.081 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+Nov-27 19:26:57.085 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Nov-27 19:26:57.102 [main] DEBUG nextflow.config.ConfigCmdAdapter - Found config local: /home/sunandini/DADA2/nextflow.config
+Nov-27 19:26:57.104 [main] DEBUG nextflow.config.ConfigCmdAdapter - Parsing config file: /home/sunandini/DADA2/nextflow.config
+Nov-27 19:26:57.106 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Nov-27 19:26:57.112 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Nov-27 19:26:57.425 [main] WARN  nextflow.config.ConfigCmdAdapter - It appears you have never run this project before -- Option `-resume` is ignored
+Nov-27 19:26:57.431 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Nov-27 19:26:57.431 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Nov-27 19:26:57.446 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/sunandini/.nextflow/secrets/store.json
+Nov-27 19:26:57.449 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [LocalSecretsProvider] - activable => LocalSecretsProvider
+Nov-27 19:26:57.459 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [intergalactic_bernard] - revision: 252e30844d
+Nov-27 19:26:57.535 [main] DEBUG nextflow.Session - Session UUID: 4156b4e2-33e6-4808-8a40-2941fa09c080
+Nov-27 19:26:57.535 [main] DEBUG nextflow.Session - Run name: intergalactic_bernard
+Nov-27 19:26:57.536 [main] DEBUG nextflow.Session - Executor pool size: 128
+Nov-27 19:26:57.543 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Nov-27 19:26:57.547 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-27 19:26:57.562 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.10.7 build 15252
+  Created: 20-11-2026 17:50 UTC 
+  System: Linux 6.8.0-147-generic
+  Runtime: Groovy 4.0.33 on OpenJDK 64-Bit Server VM 25.0.2-internal-adhoc.rattler.src
+  Encoding: UTF-8 (UTF-8)
+  Process: 3179580@iiitd [127.0.1.1]
+  CPUs: 128 - Mem: 251.6 GB (1.2 GB) - Swap: 8 GB (7.9 GB)
+Nov-27 19:26:57.574 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Nov-27 19:26:57.581 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 129; maxThreads: 1000
+Nov-27 19:26:57.628 [main] DEBUG nextflow.Session - Work-dir: /home/sunandini/DADA2/work [ext2/ext3]
+Nov-27 19:26:57.669 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[K8sExecutor]
+Nov-27 19:26:57.677 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Nov-27 19:26:57.678 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Nov-27 19:26:57.709 [main] DEBUG nextflow.Session - Session start
+Nov-27 19:26:57.714 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+Nov-27 19:26:57.957 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Nov-27 19:26:58.048 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-27 19:26:58.048 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-27 19:26:58.052 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Nov-27 19:26:58.059 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=128; memory=251.6 GB; capacity=128; pollInterval=100ms; dumpInterval=5m
+Nov-27 19:26:58.064 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Nov-27 19:26:58.094 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'RUN_DADA2': maxForks=0; fair=false; array=0
+Nov-27 19:26:58.142 [main] DEBUG nextflow.Session - Process names: RUN_DADA2
+Nov-27 19:26:58.144 [main] DEBUG nextflow.Session - Igniting dataflow network (4)
+Nov-27 19:26:58.144 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > RUN_DADA2
+Nov-27 19:26:58.145 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Main: /home/sunandini/DADA2/main.nf
+Nov-27 19:26:58.145 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Nov-27 19:26:58.145 [main] DEBUG nextflow.Session - Session await
+Nov-27 19:26:58.390 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-27 19:26:58.392 [Task submitter] INFO  nextflow.Session - [be/442319] Submitted process > RUN_DADA2
+Nov-27 19:27:40.756 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: RUN_DADA2; status: COMPLETED; exit: 1; error: -; workDir: /home/sunandini/DADA2/work/be/4423195133d9338c628d3c5f502269]
+Nov-27 19:27:40.758 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-27 19:27:40.768 [TaskFinalizer-1] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=RUN_DADA2; work-dir=/home/sunandini/DADA2/work/be/4423195133d9338c628d3c5f502269
+  error [nextflow.exception.ProcessFailedException]: Process `RUN_DADA2` terminated with an error exit status (1)
+Nov-27 19:27:40.779 [TaskFinalizer-1] ERROR nextflow.processor.TaskProcessor - Error executing process > 'RUN_DADA2'
+
+Caused by:
+  Process `RUN_DADA2` terminated with an error exit status (1)
+
+
+Command executed:
+
+  run_dada2.R \
+      raw_reads \
+      rdp_train_set_18.fa.gz \
+      rdp_species_assignment_18.fa.gz \
+      4 \
+      140 \
+      140
+
+Command exit status:
+  1
+
+Command output:
+  Found 12 paired-end samples.
+  112177520 total bases in 801268 reads from 6 samples will be used for learning the error rates.
+
+Command error:
+  Found 12 paired-end samples.
+  Creating output directory: filtered
+  112177520 total bases in 801268 reads from 6 samples will be used for learning the error rates.
+  Error rates could not be estimated (this is usually because of very few reads).
+  Error in getErrors(err, enforce = TRUE) : Error matrix is NULL.
+  Calls: learnErrors -> dada -> getErrors
+  Execution halted
+
+Work dir:
+  /home/sunandini/DADA2/work/be/4423195133d9338c628d3c5f502269
+
+Tip: view the complete command output by changing to the process work dir and entering the command `cat .command.out`
+Nov-27 19:27:40.785 [main] DEBUG nextflow.Session - Session await > all processes finished
+Nov-27 19:27:40.791 [TaskFinalizer-1] DEBUG nextflow.Session - Session aborted -- Cause: Process `RUN_DADA2` terminated with an error exit status (1)
+Nov-27 19:27:40.808 [TaskFinalizer-1] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=1; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=2m 49s; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=4; peakMemory=8 GB; ]
+Nov-27 19:27:40.812 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Nov-27 19:27:40.812 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Nov-27 19:27:40.993 [TaskFinalizer-1] DEBUG nextflow.trace.ReportObserver - Workflow completed -- rendering execution report
+Nov-27 19:27:41.289 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Nov-27 19:27:41.305 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

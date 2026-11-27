@@ -1,0 +1,14 @@
+Creating output directory: filtered
+115785 paired-reads (in 1722 unique pairings) successfully merged out of 122575 (in 5052 pairings) input.
+168950 paired-reads (in 1190 unique pairings) successfully merged out of 177194 (in 4549 pairings) input.
+87756 paired-reads (in 1176 unique pairings) successfully merged out of 93960 (in 4528 pairings) input.
+118496 paired-reads (in 2833 unique pairings) successfully merged out of 130031 (in 8320 pairings) input.
+106265 paired-reads (in 2526 unique pairings) successfully merged out of 117068 (in 8484 pairings) input.
+133870 paired-reads (in 2555 unique pairings) successfully merged out of 146432 (in 8805 pairings) input.
+171292 paired-reads (in 1223 unique pairings) successfully merged out of 176594 (in 3673 pairings) input.
+155071 paired-reads (in 2241 unique pairings) successfully merged out of 167412 (in 8107 pairings) input.
+139268 paired-reads (in 1029 unique pairings) successfully merged out of 145393 (in 4086 pairings) input.
+130954 paired-reads (in 1584 unique pairings) successfully merged out of 137863 (in 4972 pairings) input.
+130071 paired-reads (in 1675 unique pairings) successfully merged out of 137234 (in 5386 pairings) input.
+106685 paired-reads (in 1077 unique pairings) successfully merged out of 113449 (in 3765 pairings) input.
+Identified 14433 bimeras out of 15115 input sequences.

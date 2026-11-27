@@ -1,0 +1,17 @@
+nextflow.trace/v2
+realtime=730778
+%cpu=3153
+cpu_model=AMD EPYC 9334 32-Core Processor
+rchar=268216623
+wchar=48274906
+syscr=19540
+syscw=6363
+read_bytes=110592
+write_bytes=48345088
+%mem=20
+vmem=90554008
+rss=5217908
+peak_vmem=92109664
+peak_rss=5585720
+vol_ctxt=293
+inv_ctxt=1763

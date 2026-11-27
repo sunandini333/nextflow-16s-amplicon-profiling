@@ -1,0 +1,28 @@
+Found 12 paired-end samples.
+112177520 total bases in 801268 reads from 6 samples will be used for learning the error rates.
+112177520 total bases in 801268 reads from 6 samples will be used for learning the error rates.
+Sample 1 - 124236 reads in 21227 unique sequences.
+Sample 2 - 179795 reads in 27068 unique sequences.
+Sample 3 - 95476 reads in 16165 unique sequences.
+Sample 4 - 132535 reads in 25939 unique sequences.
+Sample 5 - 120192 reads in 27046 unique sequences.
+Sample 6 - 149034 reads in 28966 unique sequences.
+Sample 7 - 178408 reads in 18545 unique sequences.
+Sample 8 - 170394 reads in 30255 unique sequences.
+Sample 9 - 147304 reads in 21682 unique sequences.
+Sample 10 - 139913 reads in 22487 unique sequences.
+Sample 11 - 139374 reads in 23973 unique sequences.
+Sample 12 - 114900 reads in 17762 unique sequences.
+Sample 1 - 124236 reads in 25240 unique sequences.
+Sample 2 - 179795 reads in 35299 unique sequences.
+Sample 3 - 95476 reads in 21122 unique sequences.
+Sample 4 - 132535 reads in 34108 unique sequences.
+Sample 5 - 120192 reads in 33970 unique sequences.
+Sample 6 - 149034 reads in 35380 unique sequences.
+Sample 7 - 178408 reads in 20787 unique sequences.
+Sample 8 - 170394 reads in 39121 unique sequences.
+Sample 9 - 147304 reads in 26915 unique sequences.
+Sample 10 - 139913 reads in 30069 unique sequences.
+Sample 11 - 139374 reads in 31031 unique sequences.
+Sample 12 - 114900 reads in 22218 unique sequences.
+Pipeline complete! Generated species_abundance_matrix.csv

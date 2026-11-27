@@ -1,0 +1,5 @@
+Creating output directory: filtered
+Error rates could not be estimated (this is usually because of very few reads).
+Error in getErrors(err, enforce = TRUE) : Error matrix is NULL.
+Calls: learnErrors -> dada -> getErrors
+Execution halted

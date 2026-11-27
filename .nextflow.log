@@ -1,0 +1,109 @@
+Nov-27 19:51:49.640 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf -resume -bg
+Nov-27 19:51:49.704 [main] INFO  nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.10.7
+Nov-27 19:51:49.718 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/sunandini/.nextflow/plugins; core-plugins: nf-agent-pi@0.6.0,nf-agent@0.2.0,nf-amazon@3.12.1,nf-azure@1.24.5,nf-cloudcache@0.6.2,nf-codecommit@0.6.1,nf-console@1.3.1,nf-google@1.29.1,nf-k8s@1.6.2,nf-seqera@0.26.3,nf-tower@1.32.2,nf-wave@1.22.7
+Nov-27 19:51:49.736 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Nov-27 19:51:49.736 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Nov-27 19:51:49.739 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+Nov-27 19:51:49.750 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Nov-27 19:51:49.847 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+Nov-27 19:51:49.851 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Nov-27 19:51:49.868 [main] DEBUG nextflow.config.ConfigCmdAdapter - Found config local: /home/sunandini/DADA2/nextflow.config
+Nov-27 19:51:49.869 [main] DEBUG nextflow.config.ConfigCmdAdapter - Parsing config file: /home/sunandini/DADA2/nextflow.config
+Nov-27 19:51:49.871 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Nov-27 19:51:49.877 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Nov-27 19:51:50.202 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Nov-27 19:51:50.203 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Nov-27 19:51:50.216 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/sunandini/.nextflow/secrets/store.json
+Nov-27 19:51:50.219 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [LocalSecretsProvider] - activable => LocalSecretsProvider
+Nov-27 19:51:50.230 [main] INFO  nextflow.cli.CmdRun - Launching `main.nf` [backstabbing_ochoa] - revision: 252e30844d
+Nov-27 19:51:50.310 [main] DEBUG nextflow.Session - Session UUID: 4156b4e2-33e6-4808-8a40-2941fa09c080
+Nov-27 19:51:50.311 [main] DEBUG nextflow.Session - Run name: backstabbing_ochoa
+Nov-27 19:51:50.311 [main] DEBUG nextflow.Session - Executor pool size: 128
+Nov-27 19:51:50.319 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Nov-27 19:51:50.323 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-27 19:51:50.339 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.10.7 build 15252
+  Created: 20-11-2026 17:50 UTC 
+  System: Linux 6.8.0-147-generic
+  Runtime: Groovy 4.0.33 on OpenJDK 64-Bit Server VM 25.0.2-internal-adhoc.rattler.src
+  Encoding: UTF-8 (UTF-8)
+  Process: 3186359@iiitd [127.0.1.1]
+  CPUs: 128 - Mem: 251.6 GB (1.2 GB) - Swap: 8 GB (7.9 GB)
+Nov-27 19:51:50.351 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Nov-27 19:51:50.358 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 129; maxThreads: 1000
+Nov-27 19:51:50.422 [main] DEBUG nextflow.Session - Work-dir: /home/sunandini/DADA2/work [ext2/ext3]
+Nov-27 19:51:50.463 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[K8sExecutor]
+Nov-27 19:51:50.470 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Nov-27 19:51:50.472 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Nov-27 19:51:50.499 [main] DEBUG nextflow.Session - Session start
+Nov-27 19:51:50.505 [main] DEBUG nextflow.Session - Report file already exists: null/execution_report.html -- enable the 'report.overwrite' option in your config file to overwrite existing files
+nextflow.exception.AbortOperationException: Report file already exists: null/execution_report.html -- enable the 'report.overwrite' option in your config file to overwrite existing files
+	at nextflow.trace.ReportObserver.onFlowCreate(ReportObserver.groovy:118)
+	at nextflow.Session$_notifyFlowCreate_lambda34.doCall(Session.groovy:1307)
+	at nextflow.Session.notifyEvent(Session.groovy:1351)
+	at nextflow.Session.notifyFlowCreate(Session.groovy:1307)
+	at nextflow.Session.start(Session.groovy:696)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:123)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:449)
+	at nextflow.cli.Launcher.run(Launcher.groovy:535)
+	at nextflow.cli.Launcher.main(Launcher.groovy:641)
+Nov-27 19:51:50.506 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+Nov-27 19:51:50.755 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Nov-27 19:51:50.846 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-27 19:51:50.847 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-27 19:51:50.851 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Nov-27 19:51:50.857 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=128; memory=251.6 GB; capacity=128; pollInterval=100ms; dumpInterval=5m
+Nov-27 19:51:50.862 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Nov-27 19:51:50.890 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'RUN_DADA2': maxForks=0; fair=false; array=0
+Nov-27 19:51:50.941 [main] DEBUG nextflow.Session - Process names: RUN_DADA2
+Nov-27 19:51:50.943 [main] DEBUG nextflow.Session - Igniting dataflow network (4)
+Nov-27 19:51:50.943 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > RUN_DADA2
+Nov-27 19:51:50.944 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Main: /home/sunandini/DADA2/main.nf
+Nov-27 19:51:50.945 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Nov-27 19:51:50.945 [main] DEBUG nextflow.Session - Session await
+Nov-27 19:51:51.313 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-27 19:51:51.317 [Task submitter] INFO  nextflow.Session - [8b/7970bc] Submitted process > RUN_DADA2
+Nov-27 19:56:51.022 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 1; name: RUN_DADA2; status: RUNNING; exit: -; error: -; workDir: /home/sunandini/DADA2/work/8b/7970bc3d623974f4bb7578b98cd3b6]
+Nov-27 20:01:51.075 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 1; name: RUN_DADA2; status: RUNNING; exit: -; error: -; workDir: /home/sunandini/DADA2/work/8b/7970bc3d623974f4bb7578b98cd3b6]
+Nov-27 20:04:02.168 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: RUN_DADA2; status: COMPLETED; exit: 0; error: -; workDir: /home/sunandini/DADA2/work/8b/7970bc3d623974f4bb7578b98cd3b6]
+Nov-27 20:04:02.170 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-27 20:04:02.192 [TaskFinalizer-1] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-27 20:04:02.196 [main] DEBUG nextflow.Session - Session await > all processes finished
+Nov-27 20:04:02.265 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Nov-27 20:04:02.266 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Nov-27 20:04:02.269 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Nov-27 20:04:02.269 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'PublishDir' shutdown completed (hard=false)
+Nov-27 20:04:02.280 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=1; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=48m 43s; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=4; peakMemory=8 GB; ]
+Nov-27 20:04:02.280 [main] DEBUG nextflow.trace.ReportObserver - Workflow completed -- rendering execution report
+Nov-27 20:04:02.547 [main] WARN  nextflow.trace.ReportObserver - Failed to render execution report -- see the log file for details
+nextflow.exception.AbortOperationException: Report file already exists: null/execution_report.html -- enable the 'report.overwrite' option in your config file to overwrite existing files
+	at nextflow.trace.TraceHelper.newFileWriter(TraceHelper.groovy:66)
+	at nextflow.trace.ReportObserver.renderHtml(ReportObserver.groovy:242)
+	at nextflow.trace.ReportObserver.onFlowComplete(ReportObserver.groovy:128)
+	at nextflow.Session$_notifyFlowComplete_lambda39.doCall(Session.groovy:1321)
+	at nextflow.Session.notifyEvent(Session.groovy:1351)
+	at nextflow.Session.notifyFlowComplete(Session.groovy:1321)
+	at nextflow.Session.shutdown0(Session.groovy:936)
+	at nextflow.Session.destroy(Session.groovy:865)
+	at nextflow.script.ScriptRunner.shutdown(ScriptRunner.groovy:261)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:137)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:449)
+	at nextflow.cli.Launcher.run(Launcher.groovy:535)
+	at nextflow.cli.Launcher.main(Launcher.groovy:641)
+Caused by: java.nio.file.FileAlreadyExistsException: null/execution_report.html
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:94)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newFileChannel(UnixFileSystemProvider.java:213)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:244)
+	at java.base/java.nio.file.spi.FileSystemProvider.newOutputStream(FileSystemProvider.java:426)
+	at java.base/java.nio.file.Files.newOutputStream(Files.java:215)
+	at java.base/java.nio.file.Files.newBufferedWriter(Files.java:2725)
+	at nextflow.trace.TraceHelper.newFileWriter(TraceHelper.groovy:63)
+	... 12 common frames omitted
+Nov-27 20:04:02.552 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Nov-27 20:04:02.558 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Nov-27 20:04:02.558 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

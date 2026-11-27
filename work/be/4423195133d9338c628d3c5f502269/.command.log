@@ -1,0 +1,7 @@
+Found 12 paired-end samples.
+Creating output directory: filtered
+112177520 total bases in 801268 reads from 6 samples will be used for learning the error rates.
+Error rates could not be estimated (this is usually because of very few reads).
+Error in getErrors(err, enforce = TRUE) : Error matrix is NULL.
+Calls: learnErrors -> dada -> getErrors
+Execution halted
