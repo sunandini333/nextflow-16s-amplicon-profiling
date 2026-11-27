@@ -341,26 +341,10 @@ python3 ~/DADA2/bin/plot_abundance.py
 
 ---
 
-### 10. Clean Nextflow Cache & Push to GitHub (`DADA2` Branch)
+### 10.Push to GitHub (`DADA2` Branch)
 
 ```bash
 cd ~/DADA2
-nextflow clean -f
-
-conda activate dada2_nf
-conda env export --from-history > environment.yml
-
-cat << 'EOF' > .gitignore
-work/
-.nextflow*
-*.log
-raw_reads/
-*.zip
-*.fastq.gz
-*.fq.gz
-db/
-*.fa.gz
-EOF
 
 git checkout -B DADA2
 git add -A
