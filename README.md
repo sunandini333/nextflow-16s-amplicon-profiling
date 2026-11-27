@@ -1,7 +1,8 @@
 # 16S rRNA Amplicon Profiling Pipeline with Nextflow & DADA2 (Demo)
 
 A reproducible, self-contained **Nextflow DSL2** pipeline for paired-end 16S rRNA amplicon denoising, Amplicon Sequence Variant (ASV) inference, chimera removal, and species-level taxonomic abundance profiling using **DADA2** and the **RDP v18** reference database.
-
+> **Why a Custom Nextflow + DADA2 Pipeline vs. `nf-core/ampliseq`?**  
+> While [`nf-core/ampliseq`](https://nf-co.re/ampliseq) is the standard community workflow for full-scale amplicon suites (integrating FastQC, Cutadapt, DADA2, QIIME2, PICRUSt2, and MultiQC), it requires heavy container images or large multi-tool Conda environments. This repository demonstrates a fast, transparent **Nextflow DSL2 + DADA2** implementation that runs without Docker or root access, outputs a direct **Species × Sample abundance matrix**, and handles SRA datasets with uniform/binned quality scores (`noqualErrfun`).
 ---
 
 ## Pipeline Architecture
